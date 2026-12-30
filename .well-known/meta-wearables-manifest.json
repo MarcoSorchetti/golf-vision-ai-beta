@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "name": "Golf AI Beta",
+  "description": "Golf Vision 2.20 Beta · Caddie e strategie di gioco",
+  "appearance": {
+    "theme_color": "#09347e",
+    "icon": {
+      "src": "../golf-vision-mono.svg",
+      "type": "monochrome"
+    }
+  }
+}
